@@ -108,6 +108,7 @@ Ideias de contribuição:
 
 ## Autores
 
+- **Elves S.** - Autor - [@sirelves](https://github.com/sirelves)
 - **Docker4Noobs contributors** - Comunidade
 
 ---
