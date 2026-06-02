@@ -6,12 +6,12 @@ Antes de abrir PR, valide a ideia no canal `#4noobs` do Discord da HE4RT, como i
 
 ## Checklist do PR
 
-- [ ] O guia está finalizado.
-- [ ] O README segue o template de roadmap do 4noobs.
-- [ ] O conteúdo não fere direitos autorais.
-- [ ] A entrada foi adicionada no `README.MD` do `he4rt/4noobs`.
-- [ ] A entrada foi adicionada em `.github/config.json` do `he4rt/4noobs`.
-- [ ] Os links apontam para o repositório publicado.
+- [x] O guia está finalizado.
+- [x] O README segue o template de roadmap do 4noobs.
+- [x] O conteúdo não fere direitos autorais.
+- [x] A entrada foi adicionada no `README.MD` do `he4rt/4noobs`.
+- [x] A entrada foi adicionada em `.github/config.json` do `he4rt/4noobs`.
+- [x] Os links apontam para o repositório publicado.
 
 ## Entrada para o README.MD
 
