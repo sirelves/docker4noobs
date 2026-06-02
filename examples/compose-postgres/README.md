@@ -2,6 +2,8 @@
 
 Este exemplo sobe um PostgreSQL com volume persistente.
 
+Se o seu ambiente usa o binário antigo, troque `docker compose` por `docker-compose`.
+
 ## Subir
 
 ```bash

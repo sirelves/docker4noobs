@@ -117,10 +117,13 @@ No Linux, seu usuário talvez não tenha permissão para usar Docker sem `sudo`.
 Consulte a documentação oficial sobre o grupo `docker`:
 
 ```bash
+sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
 
-Depois disso, faça logout e login novamente.
+Se o grupo `docker` já existir, o primeiro comando pode mostrar uma mensagem de erro dizendo isso. Nesse caso, siga para o próximo comando.
+
+Depois disso, faça logout e login novamente. Em algumas instalações, reiniciar a sessão do terminal não basta; você precisa sair da sessão do sistema operacional.
 
 Importante: adicionar seu usuário ao grupo `docker` dá permissões elevadas. Faça isso apenas em uma máquina confiável.
 
