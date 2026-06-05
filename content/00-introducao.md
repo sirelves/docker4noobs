@@ -108,6 +108,12 @@ Neste guia, você vai aprender a:
 - usar Docker Compose;
 - evitar alguns erros comuns de iniciante.
 
+## Para ir além
+
+Se quiser uma introdução mais aprofundada sobre como containers funcionam por baixo dos panos, vale a leitura:
+
+- [Introdução a containers](https://caioau.net/blog/intro-containers/) — artigo da comunidade explicando os conceitos com mais detalhes.
+
 ## Exercício rápido
 
 Antes de seguir, tente explicar com suas palavras:
@@ -118,3 +124,11 @@ Antes de seguir, tente explicar com suas palavras:
 4. Por que Docker ajuda em projetos com várias dependências?
 
 Não precisa acertar perfeitamente agora. Volte a essas perguntas depois dos próximos capítulos.
+
+---
+
+<div align="center">
+
+[Índice](../README.md#roadmap) — [01 - Instalação »](01-instalacao.md)
+
+</div>
