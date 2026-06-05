@@ -94,3 +94,11 @@ Monte um ambiente com:
 - um README ensinando a rodar.
 
 Se você conseguir explicar cada parte desse ambiente para outra pessoa, você deixou de ser noob nesse pedaço.
+
+---
+
+<div align="center">
+
+[« 07 - Boas práticas](07-boas-praticas.md) — [Índice](../README.md#roadmap) — [Glossário »](glossario.md)
+
+</div>

@@ -127,6 +127,12 @@ Antes de publicar ou compartilhar uma imagem, pergunte:
 - As portas estão documentadas?
 - O comando de inicialização está claro?
 
+## Para ir além
+
+Quando quiser se aprofundar em segurança de imagens, vale a leitura:
+
+- [Dockerfile hardening](https://caioau.net/blog/dockerfile-hardening/) — boas práticas para deixar seus Dockerfiles mais seguros.
+
 ## Exercício
 
 Abra o `Dockerfile` do exemplo `node-api` e responda:
@@ -136,3 +142,11 @@ Abra o `Dockerfile` do exemplo `node-api` e responda:
 3. Existe `.dockerignore`?
 4. O container roda como root ou usuário comum?
 5. O que você melhoraria?
+
+---
+
+<div align="center">
+
+[« 06 - Docker Compose](06-docker-compose.md) — [Índice](../README.md#roadmap) — [08 - Próximos passos »](08-proximos-passos.md)
+
+</div>

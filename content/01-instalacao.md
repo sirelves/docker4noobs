@@ -16,6 +16,8 @@ Passos gerais:
 
 Link oficial: <https://docs.docker.com/desktop/setup/install/windows-install/>
 
+> 💡 **Nunca mexeu com WSL?** O WSL (Windows Subsystem for Linux) é o que permite rodar Linux dentro do Windows, e o Docker Desktop se apoia nele. Se quiser entender o WSL com calma antes de seguir, vale a pena dar uma olhada no [WSL4noobs](https://github.com/Salandin/wsl4noobs).
+
 ## macOS
 
 No macOS, use o Docker Desktop.
@@ -31,6 +33,17 @@ No Linux, você pode instalar o Docker Engine.
 Link oficial: <https://docs.docker.com/engine/install/>
 
 Em muitas distribuições, também é possível instalar Docker pelos pacotes do sistema. Para evitar versões antigas, prefira a documentação oficial da sua distro ou do Docker.
+
+### Docker Engine ou Docker Desktop?
+
+No Linux você não fica preso só ao terminal. Existem duas opções:
+
+- **Docker Engine**: roda direto na linha de comando. É a forma tradicional, mais leve e a que este guia usa nos exemplos.
+- **Docker Desktop para Linux**: além de incluir o Engine, traz uma interface gráfica para visualizar e gerenciar imagens, containers e volumes. Em distribuições suportadas — como **Ubuntu, Debian e Fedora** — ele pode facilitar bastante o início de quem está aprendendo, porque dá para enxergar o que está acontecendo sem precisar decorar comandos.
+
+Se você está começando e gosta de uma interface visual, vale instalar o Docker Desktop. Se prefere o terminal ou quer algo mais enxuto, o Docker Engine resolve. Os comandos deste guia funcionam igual nas duas opções.
+
+Link oficial do Docker Desktop para Linux: <https://docs.docker.com/desktop/setup/install/linux/>
 
 ## Testando a instalação
 
@@ -136,3 +149,11 @@ Antes de continuar, confirme:
 - `docker compose version` ou `docker-compose --version` funciona;
 - `docker ps -a` mostra o container finalizado;
 - você sabe iniciar o Docker Desktop ou o serviço do Docker.
+
+---
+
+<div align="center">
+
+[« 00 - Introdução](00-introducao.md) — [Índice](../README.md#roadmap) — [02 - Primeiros comandos »](02-primeiros-comandos.md)
+
+</div>
