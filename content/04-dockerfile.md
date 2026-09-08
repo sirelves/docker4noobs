@@ -6,46 +6,6 @@ Até agora usamos imagens prontas. Agora vamos criar uma imagem própria.
 
 `Dockerfile` é um arquivo de texto com instruções para montar uma imagem Docker.
 
-Um exemplo simples:
-
-```dockerfile
-FROM nginx:1.27-alpine
-COPY index.html /usr/share/nginx/html/index.html
-```
-
-Esse arquivo diz:
-
-- use a imagem `nginx:1.27-alpine` como base;
-- copie `index.html` para a pasta servida pelo Nginx.
-
-## Exemplo: site estático
-
-Entre na pasta:
-
-```bash
-cd examples/static-site
-```
-
-Crie a imagem:
-
-```bash
-docker build -t docker4noobs-static-site .
-```
-
-Rode:
-
-```bash
-docker run --rm -p 8080:80 docker4noobs-static-site
-```
-
-Acesse:
-
-```text
-http://localhost:8080
-```
-
-Use `Ctrl+C` para parar.
-
 ## Anatomia de um Dockerfile
 
 ### FROM
@@ -98,6 +58,46 @@ Define o comando padrão do container:
 ```dockerfile
 CMD ["node", "src/server.js"]
 ```
+
+## Um exemplo simples:
+
+```dockerfile
+FROM nginx:1.27-alpine
+COPY index.html /usr/share/nginx/html/index.html
+```
+
+Esse arquivo diz:
+
+- use a imagem `nginx:1.27-alpine` como base;
+- copie `index.html` para a pasta servida pelo Nginx.
+
+## Exemplo: site estático
+
+Entre na pasta:
+
+```bash
+cd examples/static-site
+```
+
+Crie a imagem:
+
+```bash
+docker build -t docker4noobs-static-site .
+```
+
+Rode:
+
+```bash
+docker run --rm -p 8080:80 docker4noobs-static-site
+```
+
+Acesse:
+
+```text
+http://localhost:8080
+```
+
+Use `Ctrl+C` para parar.
 
 ## Exemplo: API Node.js
 
